@@ -1,6 +1,6 @@
 # Chapter 7: How Things Work
 Unit 4: Things Around Us  |  Science  |  Book pages 104 to 116, Our Wondrous World
-Status: CHECKED against the book photos (pages 104 to 116). Round 1 review: ChatGPT (full chapter) and Gemini (partial). Corrections below are book-based. Not yet approved by both AIs.
+Status: CHECKED against the book photos (pages 104 to 116). Round 2: ChatGPT says READY after four small corrections (applied below). Gemini's point that the floating/sinking summary is inverted is not supported by page 111, which says some heavy objects sink and lighter ones float. Not yet approved by both AIs.
 
 ## What will I learn?
 - Some objects spin easily, and some do not spin well.
@@ -25,12 +25,15 @@ Collect cardboard, toothpicks, an empty ballpoint pen tube and small objects. Ma
 4. A circular spinner with a circular mark on its body.
 5. Any other spinner you like.
 - Discuss: Which spinners did not spin properly? What could be the reasons? Did the position of the hole in the first two spinners make a difference? (book page 108)
+- The first spinner, with the toothpick at the centre, looks the same from all sides. It stays upright and spins. The second spinner, with the toothpick away from the centre, does not behave in the same way (book page 108).
 - Try changing the length of the toothpick or the way the cardboard is placed. Test your change and see whether the spinner works better (book page 108).
+- What other shapes can you try? Make spinners from different shapes of cardboard, spin them and observe what happens (book page 108).
 
 ## Guided activity: Colour and spin (book page 109)
 Colour spinners in different ways. Spin them and observe what happens to the colours. The book does not give one correct answer.
 - Can you name other things around you that spin? The book gives ceiling fans and potter's wheels as examples.
-- Did You Know: a charkha is a spinning wheel used to twist cotton fibre into thread. The lattu is a popular Indian top, usually made of wood.
+- Did You Know: a charkha is a spinning wheel used to twist cotton fibre into thread. Its large wheel spins when turned by hand. Mahatma Gandhi used the charkha to make handmade clothes (book page 108).
+- Did You Know: spinning tops have been used in India for thousands of years. In earlier times, clay was used to make them. The lattu is one of the popular Indian tops, commonly made of wood (book page 109).
 
 ## Activity 3: Floating and sinking (book pages 109 to 111)
 1. Make a paper boat and float it in a bowl of water. Does it float properly, or does it flip? Compare with the pictures in the book (book page 110).
@@ -52,7 +55,7 @@ Work in a group of three or four. Collect paper, cardboard boxes, ice-cream stic
 
 ## Let us reflect (book page 115)
 1. Ravi notices that his spinner slows down and stops. Write two questions he could ask his teacher.
-2. A hanging balance, with toys on its arms, tilts towards side A. What could you do to make it balance?
+2. The following figure is bending towards side A. What should be done to balance it? (book page 115)
 3. How would you make a floating object sink, and a sinking object float?
 
 ## Do an activity: classify (book page 116)
@@ -67,6 +70,7 @@ Sort these into two columns, "Things that float" and "Things that sink": wax, co
 
 ## Quick check
 1. Why does a foil ball sink while spread-out or cup-shaped foil floats?
+   Expected answer (for the teacher): the tightly pressed ball traps less air, so it sinks. Spread-out and cup-shaped foil float (book page 112 and the teacher's note).
 2. Name one object that sank and one object that floated in your own activity. What did you learn from them?
 3. What change could you make to a spinner so that it spins better? Test it and describe what you observed.
 
