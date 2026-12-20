@@ -1,6 +1,6 @@
 # Chapter 7: How Things Work
 Unit 4: Things Around Us  |  Science  |  Book pages 104 to 116, Our Wondrous World
-Status: CHECKED against the book photos (pages 104 to 116). Round 2: ChatGPT says READY after four small corrections (applied below). Gemini's point that the floating/sinking summary is inverted is not supported by page 111, which says some heavy objects sink and lighter ones float. Not yet approved by both AIs.
+Status: CHECKED against the book photos (pages 104 to 116). Round 3: ChatGPT says READY. Gemini says NOT READY, with four points; points 1, 3 and 4 applied below, point 2 (counterexample) is a question for the child, not a new fact. Gemini's point that the floating/sinking summary is inverted is not supported by page 111. Not yet approved by both AIs.
 
 ## What will I learn?
 - Some objects spin easily, and some do not spin well.
@@ -24,7 +24,7 @@ Collect cardboard, toothpicks, an empty ballpoint pen tube and small objects. Ma
 3. A square spinner. When it spins, it looks circular (book page 108).
 4. A circular spinner with a circular mark on its body.
 5. Any other spinner you like.
-- Discuss: Which spinners did not spin properly? What could be the reasons? Did the position of the hole in the first two spinners make a difference? (book page 108)
+- Discuss: Which spinners did not spin properly? What could be the reasons? Did the position of the hole make a difference? Compare spinner 1 (toothpick at the centre) with spinner 2 (toothpick away from the centre) (book page 108).
 - The first spinner, with the toothpick at the centre, looks the same from all sides. It stays upright and spins. The second spinner, with the toothpick away from the centre, does not behave in the same way (book page 108).
 - Try changing the length of the toothpick or the way the cardboard is placed. Test your change and see whether the spinner works better (book page 108).
 - What other shapes can you try? Make spinners from different shapes of cardboard, spin them and observe what happens (book page 108).
@@ -55,7 +55,7 @@ Work in a group of three or four. Collect paper, cardboard boxes, ice-cream stic
 
 ## Let us reflect (book page 115)
 1. Ravi notices that his spinner slows down and stops. Write two questions he could ask his teacher.
-2. The following figure is bending towards side A. What should be done to balance it? (book page 115)
+2. The following figure is bending towards side A (see the picture on page 115). What should be done to balance it?
 3. How would you make a floating object sink, and a sinking object float?
 
 ## Do an activity: classify (book page 116)
@@ -64,13 +64,13 @@ Sort these into two columns, "Things that float" and "Things that sink": wax, co
 
 ## Exam traps
 - Heavy things do not always sink, and light things do not always float.
-- Iron nails sink, but whether an object floats or sinks is not decided by weight alone.
+- Iron nails sink, but weight alone does not decide whether something floats or sinks. Look at the book's table: which heavy object floated, and which light object sank?
 - The same piece of aluminium foil can float or sink when its shape is changed.
 - The position of the hole, the length of the toothpick and the way the cardboard is placed can affect how well a spinner spins.
 
 ## Quick check
 1. Why does a foil ball sink while spread-out or cup-shaped foil floats?
-   Expected answer (for the teacher): the tightly pressed ball traps less air, so it sinks. Spread-out and cup-shaped foil float (book page 112 and the teacher's note).
+   Expected answer (for the teacher, based on Activity 4 and the teacher's note): the tightly pressed ball traps less air, so it sinks. Spread-out and cup-shaped foil float. This is the teacher's interpretation of the activity, not a scientific explanation stated in the book.
 2. Name one object that sank and one object that floated in your own activity. What did you learn from them?
 3. What change could you make to a spinner so that it spins better? Test it and describe what you observed.
 
