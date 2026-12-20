@@ -1,5 +1,5 @@
 # Malayalam: Keralapaadavali (contents from the user's photos)
-Status: chapter titles and start pages copied from the contents page. The subject's status for Standard IV is not confirmed: the cover is for Standard III. Titles are in Malayalam; English translations are not yet checked.
+Status: chapter titles and start pages copied from the contents page. The school uses this Standard III book for Standard IV (confirmed by the user). Titles are in Malayalam; English translations are not yet checked.
 
 ## Bhagam 1 (Part 1)
 1. Kanakachilanka, page 7
