@@ -51,8 +51,8 @@ Units follow the book: 1 Our Community; 2 Life Around Us; 3 Health and Well Bein
 
 ### Chapter 7: How Things Work  [Science]
 - Concepts (ChatGPT): spinning; floating and sinking; how shape and material affect floating or sinking.
-- CONFLICT: Gemini accepted "force" as the high-error topic. ChatGPT says force is not in the chapter. Must be checked against the book before finalising.
-- High-error: yes (topic pending the check). Examples: 3, hands-on experiments and observation questions.
+- Checked against book pages 104 to 116: the chapter is about spinning and floating/sinking. "Force" is not a topic in these pages, so the high-error topics are spinning and floating/sinking.
+- High-error: yes. Examples: 3, hands-on experiments and observation questions.
 
 ### Chapter 8: How Things Are Made  [Science, Social cross-link]
 - Concepts: making paper by hand; paper pulp; paper made on a larger scale; recycled and coloured paper; uses of paper; the 5Rs of waste management.
@@ -76,7 +76,7 @@ Units follow the book: 1 Our Community; 2 Life Around Us; 3 Health and Well Bein
 - High-error (3 examples): 2, 4, 5, 7 (pending), 9. Others: 2 examples.
 
 ## Open items
-1. Chapter 7: decide between force and floating/sinking after checking the book.
+1. Chapter 7: resolved by the book pages (spinning and floating/sinking; no force).
 2. Check all concept lists against the book pages (the AIs' content is not yet verified).
 3. Chapter 6 tag: Health (ChatGPT) vs Science/Health (Gemini). Current plan: Health tag.
 4. EVS examples are often observation-based; call them "guided activities" where no calculation applies.
