@@ -1,70 +1,74 @@
 # Chapter 7: How Things Work
 Unit 4: Things Around Us  |  Science  |  Book pages 104 to 116, Our Wondrous World
-Status: CHECKED against the book photos (pages 104 to 116, supplied 2026-12-20). Not yet reviewed by ChatGPT and Gemini. Book activities are used as written; worked examples are our own.
+Status: CHECKED against the book photos (pages 104 to 116). Round 1 review: ChatGPT (full chapter) and Gemini (partial). Corrections below are book-based. Not yet approved by both AIs.
 
 ## What will I learn?
-- Some objects spin, and some do not spin well.
+- Some objects spin easily, and some do not spin well.
 - Some objects float on water and some sink.
 - Shape can change whether an object floats or sinks.
 
 ## The big idea
-Things work in different ways, and we can find out by testing. The book does not ask us to give a final scientific reason. It asks us to guess, test, observe and think about why.
+Things work in different ways, and we can find out by testing. We guess, test, observe and share ideas. For spinners, we do not need one final scientific reason. For floating and sinking, we suggest possible reasons and compare them with what we see.
 
 ## Activity 1: Which objects spin? (book page 105)
-Make a list of objects that can spin. Spin the coin, bangle, pencil, piece of stone, wooden top and eraser. Fill in the table: what I observe, what I wonder, what I think.
-- Example from the book: a coin shakes as it slows down. Why does it start to shake?
-- Note: coins and bangles spin, but erasers do not spin properly (book page 106).
+Do you think all objects can spin? Make a list of a few objects that you think can spin.
+Spin a coin, a bangle, a pencil, a piece of stone, a wooden top and an eraser. Complete the table with three headings: What I observe, What I wonder and What I think.
+- Example from the book: as a coin slows down, it begins to shake. Why do you think this happens?
+- Coins and bangles spin, but erasers do not spin properly (book page 106).
+- Bangle: observe the sound as time passes (the book's table asks what you hear).
 
 ## Activity 2: Making spinners (book page 107)
-Make spinners with cardboard, toothpicks, an empty ballpoint pen tube and small objects. Spin each one and record what you see.
-- Toothpick at the centre, or away from the centre.
-- A square spinner.
-- A circular spinner with a circular mark on its body.
-- Any other spinner you make.
-- Discuss: which spinners did not spin properly, and why? Did the hole in the first two spinners make a difference? (book page 108)
+Collect cardboard, toothpicks, an empty ballpoint pen tube and small objects. Make the spinners below, spin each one and record whether it spins properly. Also write any other observations.
+1. Toothpick at the centre.
+2. Toothpick away from the centre.
+3. A square spinner. When it spins, it looks circular (book page 108).
+4. A circular spinner with a circular mark on its body.
+5. Any other spinner you like.
+- Discuss: Which spinners did not spin properly? What could be the reasons? Did the position of the hole in the first two spinners make a difference? (book page 108)
+- Try changing the length of the toothpick or the way the cardboard is placed. Test your change and see whether the spinner works better (book page 108).
 
-## Worked example 1: Colour a spinner
-The book shows spinners with different colour patterns (page 109). Colour a circle in a new way, then spin it.
-- Step 1: Colour two spinners in different ways.
-- Step 2: Spin each one and watch the colours.
-- Step 3: Say what you saw. Is the spinner's colour pattern easy to see when it spins?
-Answer: Observation and discussion are the goal here. The book does not give one correct answer.
+## Guided activity: Colour and spin (book page 109)
+Colour spinners in different ways. Spin them and observe what happens to the colours. The book does not give one correct answer.
+- Can you name other things around you that spin? The book gives ceiling fans and potter's wheels as examples.
+- Did You Know: a charkha is a spinning wheel used to twist cotton fibre into thread. The lattu is a popular Indian top, usually made of wood.
 
-## Activity 3: Floating and sinking (book pages 110 and 111)
-Before dropping each object in water, guess whether it will float (F) or sink (S), and say why. Then drop it and observe.
-Objects in the book: leaf, iron nail or pin, empty steel bowl, piece of stone, empty bottle with a closed lid, bottle full of water with a closed lid.
+## Activity 3: Floating and sinking (book pages 109 to 111)
+1. Make a paper boat and float it in a bowl of water. Does it float properly, or does it flip? Compare with the pictures in the book (book page 110).
+2. Before dropping each object in water, guess whether it will float (F) or sink (S). Write why you think so. Then drop it in water, record what you observe and what could be the reason.
+Objects in the book: a leaf, an iron nail or pin, an empty steel bowl, a piece of stone, an empty bottle with a closed lid, and a bottle full of water with a closed lid.
 - Iron nails sink, while lighter objects like leaves float (book page 111).
-- But floating does not depend only on weight. Did all light objects float and all heavy objects sink? Name a heavy object that floated and a light object that sank.
+- Floating or sinking cannot be decided just by whether an object is heavy or light. Other factors also matter.
 
 ## Activity 4: Does shape matter? (book page 112)
-Use aluminium foil in three shapes: spread out, pressed tightly into a ball, and in a cup-like shape. Guess, drop, observe.
-- Foil spread out, and foil in a cup shape, floated.
-- Foil pressed tightly into a ball sank.
-- Note to the teacher: press the ball tightly so it traps as little air as possible. A loosely pressed ball may float.
-Answer: By changing the shape, we can make the same foil float or sink. Its weight did not change.
+Take a piece of aluminium foil. Test the same foil in three shapes: spread out, pressed tightly into a ball, and in a cup-like shape. Guess, drop, observe.
+- The spread-out foil and the cup-shaped foil floated. The foil pressed into a ball sank.
+- Ask an adult or your teacher to help you press the ball tightly. If it is not pressed tightly, it may float.
+- Answer: By changing the shape of the same foil, we can make it float or sink.
 
 ## Activity 5: Make boats (book pages 113 and 114)
-Make a boat using paper, cardboard boxes, ice-cream sticks, clay or other materials. Compare your boat with others. Make a table of strengths and challenges.
+Work in a group of three or four. Collect paper, cardboard boxes, ice-cream sticks, clay, adhesive tape and other materials. Draw your boat design. Make a boat that is different from the boats made by other groups. Display your boats in a class exhibition.
+- Compare your boat with other boats. Write its strengths and challenges. Does it break easily? Does it tip over easily? How could you improve it?
 - Example boats in the book: ice-cream sticks, a coconut shell with a leaf sail, and walnut shells with flags.
 
 ## Let us reflect (book page 115)
 1. Ravi notices that his spinner slows down and stops. Write two questions he could ask his teacher.
-2. A hanging figure tilts towards side A. What can be done to balance it?
+2. A hanging balance, with toys on its arms, tilts towards side A. What could you do to make it balance?
 3. How would you make a floating object sink, and a sinking object float?
 
 ## Do an activity: classify (book page 116)
-Put these in "Things that float" or "Things that sink": wax, cork, potato, marble, leaf, thermocol, eraser, tomato, pumpkin, candle, spoon, lemon, coin, ice cube.
-- Check your answers by testing, if you can.
+Sort these into two columns, "Things that float" and "Things that sink": wax, cork, potato, marble, leaf, thermocol, eraser, tomato, pumpkin, candle, spoon, lemon, coin, ice cube.
+- Test your guesses in water if you can.
 
 ## Exam traps
-- "Heavy things always sink" is wrong. Iron nails sink, but shape and other factors also matter.
-- Changing the shape of foil changes whether it floats, even though its weight stays the same.
-- A spinner's balance and the hole position both affect how it spins. Test it and say what you saw.
+- Heavy things do not always sink, and light things do not always float.
+- Iron nails sink, but whether an object floats or sinks is not decided by weight alone.
+- The same piece of aluminium foil can float or sink when its shape is changed.
+- The position of the hole, the length of the toothpick and the way the cardboard is placed can affect how well a spinner spins.
 
 ## Quick check
-1. Why does a foil boat float while a foil ball sinks?
-2. Name one light object that sinks and one heavy object that floats. (Use your own test results.)
-3. What would you change in a spinner to make it spin better? Why?
+1. Why does a foil ball sink while spread-out or cup-shaped foil floats?
+2. Name one object that sank and one object that floated in your own activity. What did you learn from them?
+3. What change could you make to a spinner so that it spins better? Test it and describe what you observed.
 
 ## Printable worksheet (to make)
 Table: object, guess (F or S), reason, result. Spinner diagrams: toothpick at centre, toothpick away, square, circle with mark.
